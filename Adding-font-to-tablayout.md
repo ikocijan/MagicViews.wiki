@@ -14,9 +14,9 @@ Font can be added to TabLayout only from code and only after Tabs have been adde
 ```java
   
 MagicTabLayout tabLayout = (MagicTabLayout) findViewById(R.id.tab_layout);
-    tabLayout.addTab(tabLayout.newTab().setText("Tab 1"));
-    tabLayout.addTab(tabLayout.newTab().setText("Tab 2"));
+tabLayout.addTab(tabLayout.newTab().setText("Tab 1"));
+tabLayout.addTab(tabLayout.newTab().setText("Tab 2"));
 
-    tabLayout.setFont("yourfont.ttf");
+tabLayout.setFont("yourfont.ttf");
     
 ```
